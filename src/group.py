@@ -31,4 +31,3 @@ def load_group_data(conn, group_id: int):
 
     return Group(group_id,name,cap,spent)
 
-
